@@ -1,0 +1,110 @@
+{"level":"info","message":"🔧 Initializing Omega Temporal Framework...","timestamp":"2026-12-16T11:00:31.926Z"}
+{"level":"info","message":"✅ Omega Temporal Framework initialized","timestamp":"2026-12-16T11:00:31.929Z"}
+{"level":"info","message":"QuantumScanner: 📡 Initializing quantum scan of target codebase...","timestamp":"2026-12-16T11:00:31.930Z"}
+{"level":"warn","message":"Target codebase directory not found. Creating mock data for demo...","timestamp":"2026-12-16T11:00:31.930Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Sequencing Code DNA...","timestamp":"2026-12-16T11:00:31.931Z"}
+{"level":"info","message":"QuantumScanner: 🗺️ Mapping logical boundaries...","timestamp":"2026-12-16T11:00:31.932Z"}
+{"level":"info","message":"QuantumScanner: ✅ Quantum scan complete. Extracted 8 genetic markers","timestamp":"2026-12-16T11:00:31.932Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Code DNA Profile: JS-First Migration | Mutation Rate: 1.50","timestamp":"2026-12-16T11:00:31.932Z"}
+{"level":"info","message":"IntentAnalyzer: 🔮 Analyzing temporal intent patterns...","timestamp":"2026-12-16T11:00:31.932Z"}
+{"level":"info","message":"IntentAnalyzer: 🔍 Reconstructing original problems from code artifacts...","timestamp":"2026-12-16T11:00:31.932Z"}
+{"level":"info","message":"IntentAnalyzer: 🎯 Identifying critical decision points in evolution...","timestamp":"2026-12-16T11:00:31.933Z"}
+{"level":"info","message":"IntentAnalyzer: 🏢 Reconstructing business context...","timestamp":"2026-12-16T11:00:31.933Z"}
+{"level":"info","message":"IntentAnalyzer: 📜 Building temporal intent timeline...","timestamp":"2026-12-16T11:00:31.933Z"}
+{"level":"error","message":"IntentAnalyzer: ❌ Intent analysis failed: Assignment to constant variable.","stack":"TypeError: Assignment to constant variable.\n    at IntentAnalyzer.buildIntentTimeline (/sessions/zen-admiring-meitner489286/mnt/outputs/quantum-archaeologist/src/agents/intent-analyzer.js:279:14)\n    at IntentAnalyzer.run (/sessions/zen-admiring-meitner489286/mnt/outputs/quantum-archaeologist/src/agents/intent-analyzer.js:30:35)\n    at QuantumArchaeologist.start (/sessions/zen-admiring-meitner489286/mnt/outputs/quantum-archaeologist/src/index.js:57:28)","timestamp":"2026-12-16T11:00:31.934Z"}
+{"level":"info","message":"🔧 Initializing Omega Temporal Framework...","timestamp":"2026-12-16T11:09:23.522Z"}
+{"level":"info","message":"📂 Loaded existing Omega temporal state","timestamp":"2026-12-16T11:09:23.525Z"}
+{"level":"info","message":"✅ Omega Temporal Framework initialized","timestamp":"2026-12-16T11:09:23.525Z"}
+{"level":"info","message":"QuantumScanner: 📡 Initializing quantum scan of target codebase...","timestamp":"2026-12-16T11:09:23.563Z"}
+{"level":"warn","message":"Target codebase directory not found. Creating mock data for demo...","timestamp":"2026-12-16T11:09:23.563Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Sequencing Code DNA...","timestamp":"2026-12-16T11:09:23.564Z"}
+{"level":"info","message":"QuantumScanner: 🗺️ Mapping logical boundaries...","timestamp":"2026-12-16T11:09:23.565Z"}
+{"level":"info","message":"QuantumScanner: ✅ Quantum scan complete. Extracted 8 genetic markers","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Code DNA Profile: JS-First Migration | Mutation Rate: 1.50","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: 🔮 Analyzing temporal intent patterns...","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: 🔍 Reconstructing original problems from code artifacts...","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: 🎯 Identifying critical decision points in evolution...","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: 🏢 Reconstructing business context...","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: 📜 Building temporal intent timeline...","timestamp":"2026-12-16T11:09:23.566Z"}
+{"level":"info","message":"IntentAnalyzer: ✅ Intent reconstruction complete. 58 temporal intent markers recovered","timestamp":"2026-12-16T11:09:23.567Z"}
+{"level":"info","message":"TimeMachine: ⏳ Calibrating temporal displacement field...","timestamp":"2026-12-16T11:09:23.567Z"}
+{"level":"info","message":"TimeMachine: 📜 Weaving temporal threads into coherent history...","timestamp":"2026-12-16T11:09:23.567Z"}
+{"level":"info","message":"TimeMachine: 🎨 Creating temporal visualization data...","timestamp":"2026-12-16T11:09:23.567Z"}
+{"level":"info","message":"TimeMachine: 📝 Generating reconstructed commit history...","timestamp":"2026-12-16T11:09:23.568Z"}
+{"level":"info","message":"TimeMachine: ✅ Time machine calibrated. 58 temporal coordinates established","timestamp":"2026-12-16T11:09:23.568Z"}
+{"level":"info","message":"UniverseSimulator: 🌌 Initializing multiverse simulation chamber...","timestamp":"2026-12-16T11:09:23.574Z"}
+{"level":"info","message":"UniverseSimulator: 🌀 Branching timeline at critical decision points...","timestamp":"2026-12-16T11:09:23.574Z"}
+{"level":"info","message":"UniverseSimulator: 📊 Analyzing multiverse metrics...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"UniverseSimulator: ✅ Multiverse simulation complete. 7 alternate realities explored","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 👥 Initiating developer psychology deep scan...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 🧠 Analyzing individual developer fingerprints...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 🤝 Reconstructing team dynamics and social graph...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 📈 Detecting stress patterns and burnout signals...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 📚 Mapping knowledge distribution and bus factors...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 💬 Analyzing communication fingerprints...","timestamp":"2026-12-16T11:09:23.575Z"}
+{"level":"info","message":"PsychProfiler: 🎭 Synthesizing complete psychological profile...","timestamp":"2026-12-16T11:09:23.576Z"}
+{"level":"info","message":"PsychProfiler: ✅ Psychology profile complete. Team cognitive map generated","timestamp":"2026-12-16T11:09:23.576Z"}
+{"level":"info","message":"🔧 Initializing Omega Temporal Framework...","timestamp":"2026-12-16T11:12:23.401Z"}
+{"level":"info","message":"📂 Loaded existing Omega temporal state","timestamp":"2026-12-16T11:12:23.408Z"}
+{"level":"info","message":"✅ Omega Temporal Framework initialized","timestamp":"2026-12-16T11:12:23.409Z"}
+{"level":"info","message":"QuantumScanner: 📡 Initializing quantum scan of target codebase...","timestamp":"2026-12-16T11:12:23.420Z"}
+{"level":"warn","message":"Target codebase directory not found. Creating mock data for demo...","timestamp":"2026-12-16T11:12:23.420Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Sequencing Code DNA...","timestamp":"2026-12-16T11:12:23.420Z"}
+{"level":"info","message":"QuantumScanner: 🗺️ Mapping logical boundaries...","timestamp":"2026-12-16T11:12:23.421Z"}
+{"level":"info","message":"QuantumScanner: ✅ Quantum scan complete. Extracted 8 genetic markers","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Code DNA Profile: JS-First Migration | Mutation Rate: 1.50","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: 🔮 Analyzing temporal intent patterns...","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: 🔍 Reconstructing original problems from code artifacts...","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: 🎯 Identifying critical decision points in evolution...","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: 🏢 Reconstructing business context...","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: 📜 Building temporal intent timeline...","timestamp":"2026-12-16T11:12:23.422Z"}
+{"level":"info","message":"IntentAnalyzer: ✅ Intent reconstruction complete. 61 temporal intent markers recovered","timestamp":"2026-12-16T11:12:23.423Z"}
+{"level":"info","message":"TimeMachine: ⏳ Calibrating temporal displacement field...","timestamp":"2026-12-16T11:12:23.423Z"}
+{"level":"info","message":"TimeMachine: 📜 Weaving temporal threads into coherent history...","timestamp":"2026-12-16T11:12:23.423Z"}
+{"level":"info","message":"TimeMachine: 🎨 Creating temporal visualization data...","timestamp":"2026-12-16T11:12:23.423Z"}
+{"level":"info","message":"TimeMachine: 📝 Generating reconstructed commit history...","timestamp":"2026-12-16T11:12:23.424Z"}
+{"level":"info","message":"TimeMachine: ✅ Time machine calibrated. 61 temporal coordinates established","timestamp":"2026-12-16T11:12:23.424Z"}
+{"level":"info","message":"UniverseSimulator: 🌌 Initializing multiverse simulation chamber...","timestamp":"2026-12-16T11:12:23.426Z"}
+{"level":"info","message":"UniverseSimulator: 🌀 Branching timeline at critical decision points...","timestamp":"2026-12-16T11:12:23.426Z"}
+{"level":"info","message":"UniverseSimulator: 📊 Analyzing multiverse metrics...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"UniverseSimulator: ✅ Multiverse simulation complete. 7 alternate realities explored","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 👥 Initiating developer psychology deep scan...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 🧠 Analyzing individual developer fingerprints...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 🤝 Reconstructing team dynamics and social graph...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 📈 Detecting stress patterns and burnout signals...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 📚 Mapping knowledge distribution and bus factors...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 💬 Analyzing communication fingerprints...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: 🎭 Synthesizing complete psychological profile...","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"PsychProfiler: ✅ Psychology profile complete. Team cognitive map generated","timestamp":"2026-12-16T11:12:23.427Z"}
+{"level":"info","message":"🔧 Initializing Omega Temporal Framework...","timestamp":"2026-12-16T11:41:55.904Z"}
+{"level":"info","message":"📂 Loaded existing Omega temporal state","timestamp":"2026-12-16T11:41:55.908Z"}
+{"level":"info","message":"✅ Omega Temporal Framework initialized","timestamp":"2026-12-16T11:41:55.908Z"}
+{"level":"info","message":"QuantumScanner: 📡 Initializing quantum scan of target codebase...","timestamp":"2026-12-16T11:41:55.938Z"}
+{"level":"warn","message":"Target codebase directory not found. Creating mock data for demo...","timestamp":"2026-12-16T11:41:55.938Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Sequencing Code DNA...","timestamp":"2026-12-16T11:41:55.938Z"}
+{"level":"info","message":"QuantumScanner: 🗺️ Mapping logical boundaries...","timestamp":"2026-12-16T11:41:55.938Z"}
+{"level":"info","message":"QuantumScanner: ✅ Quantum scan complete. Extracted 8 genetic markers","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"QuantumScanner: 🧬 Code DNA Profile: JS-First Migration | Mutation Rate: 1.50","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: 🔮 Analyzing temporal intent patterns...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: 🔍 Reconstructing original problems from code artifacts...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: 🎯 Identifying critical decision points in evolution...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: 🏢 Reconstructing business context...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: 📜 Building temporal intent timeline...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"IntentAnalyzer: ✅ Intent reconstruction complete. 60 temporal intent markers recovered","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"TimeMachine: ⏳ Calibrating temporal displacement field...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"TimeMachine: 📜 Weaving temporal threads into coherent history...","timestamp":"2026-12-16T11:41:55.939Z"}
+{"level":"info","message":"TimeMachine: 🎨 Creating temporal visualization data...","timestamp":"2026-12-16T11:41:55.940Z"}
+{"level":"info","message":"TimeMachine: 📝 Generating reconstructed commit history...","timestamp":"2026-12-16T11:41:55.940Z"}
+{"level":"info","message":"TimeMachine: ✅ Time machine calibrated. 60 temporal coordinates established","timestamp":"2026-12-16T11:41:55.940Z"}
+{"level":"info","message":"UniverseSimulator: 🌌 Initializing multiverse simulation chamber...","timestamp":"2026-12-16T11:41:55.941Z"}
+{"level":"info","message":"UniverseSimulator: 🌀 Branching timeline at critical decision points...","timestamp":"2026-12-16T11:41:55.941Z"}
+{"level":"info","message":"UniverseSimulator: 📊 Analyzing multiverse metrics...","timestamp":"2026-12-16T11:41:55.941Z"}
+{"level":"info","message":"UniverseSimulator: ✅ Multiverse simulation complete. 7 alternate realities explored","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 👥 Initiating developer psychology deep scan...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 🧠 Analyzing individual developer fingerprints...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 🤝 Reconstructing team dynamics and social graph...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 📈 Detecting stress patterns and burnout signals...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 📚 Mapping knowledge distribution and bus factors...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 💬 Analyzing communication fingerprints...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: 🎭 Synthesizing complete psychological profile...","timestamp":"2026-12-16T11:41:55.942Z"}
+{"level":"info","message":"PsychProfiler: ✅ Psychology profile complete. Team cognitive map generated","timestamp":"2026-12-16T11:41:55.942Z"}
