@@ -1,0 +1,6 @@
+organization=radhakadam67
+projectKey=radhakadam67_quantum-archaeologist
+serverUrl=https://sonarcloud.io
+dashboardUrl=https://sonarcloud.io/dashboard?id=radhakadam67_quantum-archaeologist
+ceTaskId=AaKEugDiiv-XjZmXwf8u
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaKEugDiiv-XjZmXwf8u
